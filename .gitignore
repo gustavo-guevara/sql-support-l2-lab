@@ -1,0 +1,3 @@
+tickets/data/
+*.log
+.DS_Store
